@@ -1,0 +1,9 @@
+{
+  "svgPath": "safety-steps.svg",
+  "svgFilename": "safety-steps.svg",
+  "brandColor": "#d7e3a1",
+  "tone": "neutral",
+  "motion": "float-spin",
+  "rotateSpeed": 0.3,
+  "source": "https://safetysteps.de/"
+}
